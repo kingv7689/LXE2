@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>灵仙儿 · 灵源社探秘篇</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#8B9A8A',
+                        secondary: '#D4C8B8',
+                        neutral: '#F8F5F0',
+                        textMain: '#3A3A3A',
+                        textSecondary: '#6B6B6B'
+                    },
+                    fontFamily: {
+                        sans: ['PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-balance {
+                text-wrap: balance;
+            }
+        }
+    </style>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            overscroll-behavior: none;
+        }
+        .chapter-title {
+            background: linear-gradient(90deg, transparent, #D4C8B822, transparent);
+        }
+        .character-card {
+            background: rgba(255,255,255,0.7);
+            backdrop-filter: blur(8px);
+        }
+    </style>
+</head>
+<body class="bg-neutral text-textMain font-sans">
+    <!-- 顶部导航 -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-neutral/90 backdrop-blur-sm transition-all duration-300 shadow-sm">
+        <div class="max-w-[428px] mx-auto px-4 py-3 flex justify-between items-center">
+            <h1 class="text-lg font-medium text-primary">灵仙儿</h1>
+            <button id="backTop" class="w-10 h-10 rounded-full bg-white/80 flex items-center justify-center shadow-sm active:scale-95 transition">
+                <i class="fa fa-arrow-up text-primary"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 内容容器 -->
+    <div class="max-w-[428px] mx-auto pt-16 pb-20 px-4">
+        <!-- 封面 -->
+        <section id="cover" class="mb-12">
+            <img src="https://aka.doubaocdn.com/s/zHwB1wUcEG" alt="小说封面" class="w-full rounded-2xl shadow-lg mb-6">
+            <div class="text-center">
+                <h1 class="text-3xl font-bold mb-2 text-textMain">灵仙儿 1</h1>
+                <h2 class="text-xl text-primary mb-4">灵源·社 探秘篇</h2>
+                <p class="text-textSecondary">作者：颜春（灵蛇母）｜锦弦（灵蛇君）｜神圣（灵蛇仙）</p>
+            </div>
+        </section>
+
+        <!-- 主角团 -->
+        <section id="characters" class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-center chapter-title py-2">主角团</h2>
+            <div class="grid grid-cols-2 gap-4">
+                <!-- 蛇幻阴 -->
+                <div class="character-card rounded-xl p-3 shadow-sm">
+                    <img src="https://aka.doubaocdn.com/s/Qz6v1wUcEJ" alt="蛇幻阴" class="w-full rounded-lg mb-2">
+                    <h3 class="font-medium text-sm">蛇幻阴</h3>
+                    <p class="text-xs text-textSecondary">大公主 · 幽灵蛇</p>
+                </div>
+                <!-- 蛇泉影 -->
+                <div class="character-card rounded-xl p-3 shadow-sm">
+                    <img src="https://aka.doubaocdn.com/s/FdcP1wUcEK" alt="蛇泉影" class="w-full rounded-lg mb-2">
+                    <h3 class="font-medium text-sm">蛇泉影</h3>
+                    <p class="text-xs text-textSecondary">二公子 · 黑铁金头蛇</p>
+                </div>
+                <!-- 蛇灵锦 -->
+                <div class="character-card rounded-xl p-3 shadow-sm">
+                    <img src="https://aka.doubaocdn.com/s/yuFL1wUcEH" alt="蛇灵锦" class="w-full rounded-lg mb-2">
+                    <h3 class="font-medium text-sm">蛇灵锦</h3>
+                    <p class="text-xs text-textSecondary">三公主 · 银蛇</p>
+                </div>
+                <!-- 蛇幻然 -->
+                <div class="character-card rounded-xl p-3 shadow-sm">
+                    <img src="https://aka.doubaocdn.com/s/NIv31wUcEH" alt="蛇幻然" class="w-full rounded-lg mb-2">
+                    <h3 class="font-medium text-sm">蛇幻然</h3>
+                    <p class="text-xs text-textSecondary">小公主 · 金蛇</p>
+                </div>
+                <!-- 蛇月玲 -->
+                <div class="character-card rounded-xl p-3 shadow-sm">
+                    <img src="https://aka.doubaocdn.com/s/QTBw1wUcEI" alt="蛇月玲" class="w-full rounded-lg mb-2">
+                    <h3 class="font-medium text-sm">蛇月玲</h3>
+                    <p class="text-xs text-textSecondary">圣女 · 蓝雪蛇</p>
+                </div>
+                <!-- 蛇悦贞 -->
+                <div class="character-card rounded-xl p-3 shadow-sm">
+                    <img src="https://aka.doubaocdn.com/s/xo6h1wUcEz" alt="蛇悦贞" class="w-full rounded-lg mb-2">
+                    <h3 class="font-medium text-sm">蛇悦贞</h3>
+                    <p class="text-xs text-textSecondary">圣女 · 白雪蛇</p>
+                </div>
+                <!-- 蛇雨昊 -->
+                <div class="character-card rounded-xl p-3 shadow-sm">
+                    <img src="https://aka.doubaocdn.com/s/sm5Q1wUcF4" alt="蛇雨昊" class="w-full rounded-lg mb-2">
+                    <h3 class="font-medium text-sm">蛇雨昊</h3>
+                    <p class="text-xs text-textSecondary">少爷 · 黑铁蛇</p>
+                </div>
+                <!-- 鸾羽玫 -->
+                <div class="character-card rounded-xl p-3 shadow-sm">
+                    <img src="https://aka.doubaocdn.com/s/yGeL1wUcF2" alt="鸾羽玫" class="w-full rounded-lg mb-2">
+                    <h3 class="font-medium text-sm">鸾羽玫</h3>
+                    <p class="text-xs text-textSecondary">成员 · 青鸾</p>
+                </div>
+                <!-- 象阳生 -->
+                <div class="character-card rounded-xl p-3 shadow-sm">
+                    <img src="https://aka.doubaocdn.com/s/7QNM1wUcFX" alt="象阳生" class="w-full rounded-lg mb-2">
+                    <h3 class="font-medium text-sm">象阳生</h3>
+                    <p class="text-xs text-textSecondary">成员 · 大象</p>
+                </div>
+                <!-- 鹤平风 -->
+                <div class="character-card rounded-xl p-3 shadow-sm">
+                    <img src="https://aka.doubaocdn.com/s/NreK1wUcF3" alt="鹤平风" class="w-full rounded-lg mb-2">
+                    <h3 class="font-medium text-sm">鹤平风</h3>
+                    <p class="text-xs text-textSecondary">男神 · 巨鹤</p>
+                </div>
+                <!-- 毕墨方 -->
+                <div class="character-card rounded-xl p-3 shadow-sm">
+                    <img src="https://aka.doubaocdn.com/s/ugkx1wUcF2" alt="毕墨方" class="w-full rounded-lg mb-2">
+                    <h3 class="font-medium text-sm">毕墨方</h3>
+                    <p class="text-xs text-textSecondary">男神 · 毕方</p>
+                </div>
+                <!-- 蛇昙玉 -->
+                <div class="character-card rounded-xl p-3 shadow-sm">
+                    <img src="https://aka.doubaocdn.com/s/hRjN1wUcG7" alt="蛇昙玉" class="w-full rounded-lg mb-2">
+                    <h3 class="font-medium text-sm">蛇昙玉</h3>
+                    <p class="text-xs text-textSecondary">月蛇公主 · 月蛇</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 第一章 -->
+        <section id="chapter1" class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-center chapter-title py-2">第一章 金蛇惨遇</h2>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">盘古开天辟地之后，灵界渐渐出现了大大小小的部落。灵仙儿部落坐落在灵气最充沛的山川之间，宫殿外云雾缭绕，四季花木不败。</p>
+            
+            <img src="https://aka.doubaocdn.com/s/XAXU1wUcG7" alt="皇后与幻然讲述往事" class="w-full rounded-xl shadow-md my-6">
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">这一天，神蛇皇后望着窗外的金光，对侍女鹊瑾吩咐道：“去把蛇幻然叫来。”鹊瑾应声退下。不一会儿，金蛇公主蛇幻然便来到殿前。她天生金鳞明亮，性子急，却也大方勇敢，是部落中人人喜爱的公主。</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">皇后轻轻拉住她的手，说：“幻然，母后有一件事从未告诉你。其实，你还有一个哥哥，两个姐姐……”话未说完，蛇幻然已经睁大眼睛，急切地叫道：“母后，那快带我去见他们呀！”</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">皇后摇了摇头，温声道：“现在还不能见。你必须亲自去找他们。”蛇幻然歪着头问：“为什么？”皇后叹了口气，缓缓讲起往事。</p>
+            
+            <img src="https://aka.doubaocdn.com/s/fdHY1wUcGA" alt="魔法师潜入王宫" class="w-full rounded-xl shadow-md my-6">
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">原来十年前，神蛇皇后曾生下四颗金蛋。那时天下大乱，灵界、恶界、仙界纷争不断。灵仙儿部落灵气丰沛，许多势力都想夺取这片土地。恶界的一位黑暗魔法师久攻不下，便悄悄潜入王宫，想毁掉四颗金蛋。</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">魔法师认为二王子蛇泉影日后必成大患，便用黑火焚烧了其中一颗蛋。就在这危急时刻，侍女鲤梦园闯了进来。魔法师惊慌之下卷起大公主蛇幻阴和三公主蛇灵锦，转身逃出王宫。</p>
+            
+            <img src="https://aka.doubaocdn.com/s/ucWI1wUcG6" alt="灵锦滚落山崖" class="w-full rounded-xl shadow-md my-6">
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">鲤梦园立刻大喊：“来人呐！魔法师抢走公主了！”护卫婴幻听见呼声，提起铁金钩追了出去。他一路追到山前，魔法师手中忽然一松，三公主蛇灵锦从云雾间滚落山崖，转眼消失不见。婴幻又急又怒，只得让铁金钩去寻三公主，自己继续追赶魔法师。可魔法师化作一道青烟，逃入恶境。</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">神蛇皇后悲痛不已，请来当地最有名的算卦师推演。卦象显示，只有等蛇幻然长到十岁，吸收金蛋残留的金光，才有机会找回大公主、二公子和三公主。</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">十年一晃而过。蛇幻然终于长到了十岁。听完母后的讲述，她既震惊又激动，当即带着鲤梦园和婴幻，吸收金蛋上的金光，踏上寻找亲人的道路。</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">他们沿着当年的路线走了两天，来到一座雾气沉沉的山前。婴幻指着远处说：“幻然公主，后面那座山，就是当年三公主掉落的地方。”众人走入山谷，却没想到危险已经逼近。</p>
+            
+            <img src="https://aka.doubaocdn.com/s/AyPq1wUcG6" alt="幻然被仙鹤袭击昏迷" class="w-full rounded-xl shadow-md my-6">
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">一只仙鹤从林中猛然飞出，俯冲而下，利爪直抓蛇幻然。蛇幻然立刻抽出金源剑格挡。可仙鹤是蛇族天敌，她的法力受到压制，只能发挥不到一半。仙鹤抖动羽毛，羽片化作箭雨射来，蛇幻然躲避不及，被震飞出去，重重撞在树上，昏了过去。</p>
+            
+            <img src="https://aka.doubaocdn.com/s/jrTi1wUcG3" alt="魂识进入长寿宫" class="w-full rounded-xl shadow-md my-6">
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">恍惚间，蛇幻然的魂识飘到一座宫殿前。殿门上写着三个大字：长寿宫。她走入殿中，试探着问：“有人吗？”一个威严的声音在殿内响起：“蛇幻然，我召你来，是要把镇殿三宝之一——仪萧笛传给你。”话音刚落，一道金光卷着狂风扑面而来。</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">等蛇幻然醒来，一支玉色长笛已经静静躺在她面前。与此同时，现实中的仙鹤再次发出光束。危急关头，一道黑影喷出蓝色光柱，替她挡住攻击。蛇幻然握住仪萧笛，吹响《春到湘江》，万道金光迸发而出，将仙鹤远远击退。</p>
+            
+            <img src="https://aka.doubaocdn.com/s/7dVU1wUcGs" alt="吹笛退敌，泉影相认" class="w-full rounded-xl shadow-md my-6">
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">黑影走近，众人才看清，那是一条黑铁金头蛇。他身形挺拔，神情沉稳，自称：“我是蛇泉影，奉师父之命寻找有缘人。”蛇幻然怔了怔，随即惊喜地喊道：“二哥！原来你就是二哥！”她把往事一一告诉蛇泉影，众人终于认亲，继续向山谷深处寻找三公主。</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">不久，他们来到一座断桥旁。蛇幻然一时不慎跌下山谷，众人也跟着跳下。幸好大家都不是普通生灵，并未受伤。山谷底下灵气环绕，泉水清澈，柳树低垂，雾气如轻纱般飘动，仿佛一处隐秘仙境。</p>
+            
+            <img src="https://aka.doubaocdn.com/s/cF7i1wUcGk" alt="灵泉边找到灵锦" class="w-full rounded-xl shadow-md my-6">
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">他们顺着小路来到灵泉边，看见一座八角亭。亭中有一张石床，石床上躺着一条银蛇。她周身灵气流转，面若桃花，头戴银花灿冠，披着晶莹羽绒披风，衣裙如月光织成。银蛇缓缓醒来，微笑道：“呀，今日竟来了贵客。”</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">她颈间一颗金银交映的灵珠忽然发出光芒。蛇幻然立刻认出，那正是金蛇蛋留下的气息。她激动地问：“你就是我的三姐蛇灵锦吗？”蛇灵锦疑惑地看着她：“你为什么认识我？”蛇幻然便把所有经过讲给她听。姐妹相认后，金蛇与银蛇仿佛天生亲近，立即结下深厚情谊。</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">众人继续向恶境边缘前进。忽然，草丛中钻出一条绿色幽灵蛇。她眼中满是怒意，猛地向蛇幻然一行扑来。</p>
+            
+            <img src="https://aka.doubaocdn.com/s/IhJS1wUcGi" alt="幻阴冲出攻击众人" class="w-full rounded-xl shadow-md my-6">
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">双方交手后，幽灵蛇寡不敌众，迅速退回恶境。</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">原来，这条幽灵蛇正是大公主蛇幻阴。当年她被魔法师掳走后，记忆被封印，只能听命于恶界。魔法师得知她与灵界众人接触，恼羞成怒，将她关了起来。蛇幻阴受尽饥饿与寒冷，终于趁夜带着行李逃出恶界，投奔蛇幻然等人。</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">众人确认她的身份后，带她回到王宫。在王宫金光与金蛋残灵的照耀下，蛇幻阴尘封的记忆慢慢苏醒。四位皇亲终于团聚，大家紧紧拥抱在一起，享受这迟来的团圆。</p>
+        </section>
+
+        <!-- 第二章 -->
+        <section id="chapter2" class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-center chapter-title py-2">第二章 比武相识</h2>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">五年一度的比武大赛即将开始。这场大赛会选出一百名弟子，送往灵源学堂修炼。蛇幻然、蛇泉影、蛇灵锦、蛇幻阴，以及蛇悦贞、蛇月玲等人都来到广场。</p>
+            
+            <img src="https://aka.doubaocdn.com/s/LjDU1wUcGg" alt="热闹的比武广场" class="w-full rounded-xl shadow-md my-6">
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">广场上人山人海，有英姿勃发的仙鹤，有妩媚灵巧的狐狸，也有蹦蹦跳跳的小兔子，热闹得像一片翻涌的海。</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">一只体型巨大的大象率先登台。他身着灰衣，声音洪亮：“诸位弟子，我乃象阳生，属木。谁愿与我一战？”话音刚落，一位白衣玉冠、面带笑意的白鹤飞身上台，道：“象阳生师兄，今日就让我们一决高下。我乃清宁森林鹤严风。”</p>
+            
+            <img src="https://aka.doubaocdn.com/s/ZUhZ1wUcGk" alt="象阳生与鹤平风交手" class="w-full rounded-xl shadow-md my-6">
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">鹤严风抬手召来一阵小旋风，直扑象阳生。象阳生扬起大掌，一掌将旋风扇回。鹤严风侧身避开，又唤出清风刃。象阳生也召出开山神斧，两件兵器相撞，火星四溅。象阳生一个转身，险些把鹤严风扫下台；鹤严风抓住破绽，卷起一股更大的旋风，将象阳生吹下比武台。</p>
+            
+            <img src="https://aka.doubaocdn.com/s/ry2s1wUcGo" alt="象阳生压到蛇雨昊" class="w-full rounded-xl shadow-md my-6">
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">台下一条黑铁蛇好心上前接住他，没想到反被象阳生压在身下。象阳生还一脸疑惑地说：“咦？怎么摔下来一点也不疼，还软软的。”黑铁蛇气得大叫：“象阳生！我好心救你，你竟然把我当垫子！”众人哄笑起来。蛇泉影上前扶起黑铁蛇，那黑铁蛇自我介绍道：“大家好，我叫蛇雨昊。”</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">蛇悦贞看着蛇泉影，忍不住小声说：“泉影哥哥怎么这么黑呀，像……”蛇月玲接话道：“像一瓶墨汁，盖子还是金色的！”从此，蛇泉影便多了一个外号——“黑墨汁”。</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">随后，蛇月玲登上比武台，准备挑战鹤严风。两人越打越激烈，但蛇族面对鹤族仍受天性压制，蛇月玲渐渐落了下风。鹤严风冷笑一声：“看我的清风刃，化弓！”清风刃化作长弓，一支银光闪烁的风箭破空而出，直射蛇月玲。</p>
+            
+            <img src="https://aka.doubaocdn.com/s/aCtQ1wUcHX" alt="蛇昙玉出手挡箭" class="w-full rounded-xl shadow-md my-6">
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">就在风箭距离她只剩一寸时，一枚手掌大小的玉玦飞来，“铛”的一声挡住箭锋。一个紫衣少女走上比武台，手握玉玦，冷声道：“欺负女孩子算什么好汉？”她正是蛇昙玉。</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">蛇悦贞也不甘示弱，举起冰玉弓道：“你的箭也没有多厉害嘛。”鹤严风挑眉：“比就比，谁怕谁？”蛇悦贞拉开冰玉弓。</p>
+            
+            <img src="https://aka.doubaocdn.com/s/aCm11wUcHX" alt="冰箭与风箭相撞" class="w-full rounded-xl shadow-md my-6">
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">传说这张弓由极北之地的晶珠化形，天生有灵。她搭上一支绣着九尾狐纹样的冰箭，箭光清澈，寒气四散。冰箭与风箭在半空相撞，发出清脆的爆响。两支箭同时反弹，双方迅速闪避，台下观众看得屏住呼吸。鹤严风笑道：“小雪蛇，看来你也不过如此。”</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">比武正精彩时，一名红发红衣的男子突然大笑起来。众人都愣住了：“这人是谁？怎么笑得像着了火？”台下一位披着绿纱的姑娘慢悠悠地说：“我可不觉得他有多有名。我觉得他像……一个火团子。”全场顿时爆笑。</p>
+            
+            <img src="https://aka.doubaocdn.com/s/z5Qx1wUcHZ" alt="毕墨方与鸾羽玫跳上台" class="w-full rounded-xl shadow-md my-6">
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">红衣男子并不生气，反而跳上比武台，道：“我叫毕墨方，今日就和你这个小青团比一比！”青衣女子也跃上台，她正是青鸾鸾羽玫。场面一时热闹起来。</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">另一边，蛇灵锦与毕墨方对上。蛇灵锦聚集灵气，化出一片火球，火光如千军万马奔腾，照亮半边天空。毕墨方毫不畏惧，连续几个翻身躲过攻击，随后挥拳冲来。蛇灵锦吐出一朵白莲，稳稳接住这一拳。两人同时后退数步。</p>
+            
+            <img src="https://aka.doubaocdn.com/s/3fZ81wUcHO" alt="灵锦与毕墨方交手" class="w-full rounded-xl shadow-md my-6">
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">毕墨方眼中闪过惊讶：“没想到你还挺厉害。不过，接下来我可不会手下留情。”他掌心飞出一道金光，金光又化成无数细小光点，排成方阵，将蛇灵锦困在中央。“这是我新学的金光阵，看你怎么逃出来！”</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">蛇灵锦并未慌乱。她凝神聚气，轻轻一跃，身形如仙子腾空，随后展臂一旋，竟从阵眼上方跃出。毕墨方怔在原地，脸上写满不敢置信。两人再次交手时，蛇灵锦暗中放出一枚小火球，悄悄绕到毕墨方脚边。</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">毕墨方打得正起劲，忽然觉得腿上一烫，低头一看，顿时惊叫：“救命啊！我的腿着火了！”他的叫声引起了鹤严风的注意。鹤严风怒道：“好你个蛇灵锦，竟敢欺负我兄弟！”说罢化作一道白影扑向蛇灵锦。</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">蛇幻阴见蛇灵锦吃亏，立刻冲上前去。可鹤族是蛇族天敌，蛇灵锦等人很快陷入劣势。蛇幻阴怒气上头，几乎失去理智，疯狂地攻击鹤严风。关键时刻，蛇灵锦灵机一动，低声对蛇幻阴说了一个计策。</p>
+            
+            <img src="https://aka.doubaocdn.com/s/AUnU1wUcHX" alt="联手打下鹤平风，和解" class="w-full rounded-xl shadow-md my-6">
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">蛇幻阴眼中重新燃起光芒。她故意挑衅道：“鹤严风，看来你也不过如此。有本事就过来呀！”鹤严风果然上当，化回原形向她扑去。就在他全力前冲的一瞬间，蛇灵锦突然出现在他身后，银色长尾带着寒光猛然一扫。</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">只听“啪”的一声，鹤严风被打下比武台，脚朝天、脸朝地摔在地上。观众先是一静，随后爆发出惊呼。蛇灵锦虽然赢了，却并不骄傲。她立刻跳下台，扶起鹤严风。鹤严风拍了拍衣衫，也由衷佩服她的机智与善良。</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">这场比武之后，大家从对手变成了朋友。最后，十二位伙伴都顺利被灵源学堂录取。四大皇亲邀请众人来到王宫做客，大家聊了一夜，才知道那位紫衣少女叫蛇昙玉，法宝是蝶真玉；青衣女子名叫鸾羽玫，是一只青鸾。第二天清晨，他们收拾行装，一同前往灵源堂报到。</p>
+        </section>
+
+        <!-- 第三章 -->
+        <section id="chapter3" class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-center chapter-title py-2">第三章 奇怪的仪式</h2>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">上回说到，蛇灵锦等人来到灵源堂门口报到。灵源堂果然是一处修炼胜地：茂竹成林，山水环绕，云雾在檐角间轻轻流动。</p>
+            
+            <img src="https://aka.doubaocdn.com/s/UA7B1wUcHc" alt="灵源堂门口，老师迎接" class="w-full rounded-xl shadow-md my-6">
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">众人刚到校门口，便看见一片竹林随风摇晃。“簌簌”“沙沙”的声响清脆明亮，像一场天然的乐曲。竹林深处走出一位身穿金色长衣的中年男子。他面容慈祥，语气温和：“亲爱的同学们，你们好。我是你们的老师，蟾明亮。”</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">蛇灵锦恭敬行礼，又向老师介绍了同行的伙伴。蟾明亮带着大家来到一条铺满小石子的路前。他大手一挥，地上的石子竟纷纷动了起来。随着一连串清脆的碰撞声，石子排列成“欢迎新同学”几个大字。紧接着，小石子们齐声说道：“欢迎同学们！”</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">众人惊叹不已。蟾明亮笑道：“在灵源堂，万物皆有灵。你们以后会慢慢习惯的。”仿佛听懂了他的话，旁边的竹林也轻轻摇摆起来，像是在点头。</p>
+            
+            <img src="https://aka.doubaocdn.com/s/IsqP1wUcID" alt="众人走进灵源堂殿堂" class="w-full rounded-xl shadow-md my-6">
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">随后，大家跟着蟾明亮走进一座铺满灵砖的殿堂。殿堂里光影流动，墙壁上刻着古老符纹。可他们刚踏进去，身后忽然传来一声尖叫。众人回头一看，脸色顿时变了，有些胆小的学生甚至转身从后门逃了出去。</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">一道黑影打破了殿堂的宁静。它举起锋利的爪子，猛地朝蛇灵锦等人扑来。众人这才看清，那竟是一只由黑色雪凝聚而成的巨大怪物。它身躯庞大，手臂粗壮，仿佛一拳就能轰塌整座山。</p>
+            
+            <img src="https://aka.doubaocdn.com/s/JkCD1wUcIF" alt="黑雪怪抓住蛇悦贞" class="w-full rounded-xl shadow-md my-6">
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">黑雪怪一把抓住蛇悦贞，张开大嘴，露出锋利的牙齿，眼看就要把她吞下。千钧一发之际，另一道黑影冲来，重重给了黑雪怪一拳。原来，那竟是另一只黑雪怪。</p>
+            
+            <img src="https://aka.doubaocdn.com/s/Kugj1wUcIH" alt="另一只雪怪撞开，悦贞逃回" class="w-full rounded-xl shadow-md my-6">
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">趁着两只怪物互相撞击的空隙，蛇悦贞纵身一跃，逃回了伙伴们身后。</p>
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">猎物逃脱，黑雪怪愤怒极了。它抬起巨掌，狠狠向众人砸来。大家连忙四散躲避。见一击不中，黑雪怪又吐出一团黑色黏液。那黏液裹着恶臭，翻滚着飞向蛇灵锦等人。</p>
+            
+            <img src="https://aka.doubaocdn.com/s/e3qm1wUcIE" alt="黑雪怪吐黏液，众人躲避" class="w-full rounded-xl shadow-md my-6">
+            
+            <p class="text-base leading-relaxed mb-4 text-balance">蟾明亮老师立刻挡在学生们面前，双手结印，与黑雪怪缠斗在一起。只见他掌心金光大盛，一道耀眼的光芒破空而出，直射向黑雪怪——</p>
+            
+            <img src="https://aka.doubaocdn.com/s/91e01wUcIF" alt="蟾老师出手保护学生" class="w-full rounded-xl shadow-md my-6">
+            
+            <div class="bg-white/50 rounded-xl p-4 text-center mt-6">
+                <p class="text-textSecondary italic">【编辑提示：第3章原稿至此中断。建议作者补写后续仪式规则、黑雪怪来源、学生如何通过考验，以及本章结尾悬念。】</p>
+            </div>
+        </section>
+
+        <!-- 底部 -->
+        <footer class="text-center text-textSecondary text-sm mt-12">
+            <p>灵仙儿 · 灵源社探秘篇</p>
+            <p class="mt-1">适配iPhone 12 Pro Max 移动端读本</p>
+        </footer>
+    </div>
+
+    <script>
+        // 回到顶部
+        const backTop = document.getElementById('backTop');
+        backTop.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // 导航栏滚动效果
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-md');
+            } else {
+                navbar.classList.remove('shadow-md');
+            }
+        });
+
+        // 阻止双击缩放
+        let lastTouchEnd = 0;
+        document.addEventListener('touchend', function (e) {
+            const now = Date.now();
+            if (now - lastTouchEnd <= 300) {
+                e.preventDefault();
+            }
+            lastTouchEnd = now;
+        }, false);
+    </script>
+</body>
+</html>
